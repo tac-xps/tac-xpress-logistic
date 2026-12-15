@@ -1,7 +1,5 @@
 # Platform Surfaces
 
-**Author & Copyright Holder:** Oliver Oinam
-
 TAC-XPRESS serves shippers, hub dispatchers, warehouse operators, billing administrators, and delivery drivers through six integrated operational surfaces on `https://tacservice.in`.
 
 ## 1. Public Brand Site & Freight Inquiry (`/`)

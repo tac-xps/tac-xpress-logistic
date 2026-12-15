@@ -9,9 +9,6 @@
     <strong>All-India air and surface freight operations platform anchored on New Delhi (DEL) and Imphal (IMF).</strong>
   </p>
   <p>
-    <em>Built and owned by <strong>Oliver Oinam</strong> &bull; All source code and intellectual property rights reserved.</em>
-  </p>
-  <p>
     <a href="https://tacservice.in">Live Platform</a>
     &bull;
     <a href="#production-architecture">Private Multi-Repo Architecture</a>
@@ -39,7 +36,7 @@
 >
 > This repository (`tac-xps/tac-xpress-logistic`) is the official **public documentation, system architecture, and platform showcase** for **[TAC-XPRESS (`tacservice.in`)](https://tacservice.in)**.
 >
-> This is **not** a demo or open-source starter template. All proprietary source code, algorithms, database schemas, GST invoicing engines, payment verification handlers, and deployment secrets are strictly protected across **three isolated private GitHub repositories** authored and owned by **Oliver Oinam**:
+> This is **not** a demo or open-source starter template. All proprietary source code, algorithms, database schemas, GST invoicing engines, payment verification handlers, and deployment secrets are strictly protected across **three isolated private GitHub repositories**:
 >
 > - **`tac-xps/tac-xpress` (Private):** Full-stack commercial Next.js 16 application housing public booking, live tracking, Razorpay checkout, WhatsApp relay, staff operations control center, driver mobile ePoD portal, and statutory GST billing logic.
 > - **`tac-xps/tac-xpress-ops` (Private):** Isolated disaster-recovery capture repository automating encrypted offsite Restic snapshots.
@@ -95,24 +92,9 @@ TAC-XPRESS unifies customer booking, real-time parcel tracking, mobile GST settl
 
 TAC-XPRESS separates public presentation from private operational control and disaster recovery across isolated trust boundaries:
 
-```mermaid
-flowchart LR
-  PublicRepo["tac-xpress-logistic (PUBLIC)\nDocs, Diagrams & Brand Visuals Only"]
-
-  subgraph Private["Private GitHub Organization (Owned by Oliver Oinam)"]
-    Core["tac-xpress (PRIVATE)\nCommercial Application, Server Actions,\nGST Engine, Payment Verification & ORM"]
-    Ops["tac-xpress-ops (PRIVATE)\nEncrypted Restic Backup Capture"]
-    Mon["tac-xpress-monitor (PRIVATE)\nRead-Only Ed25519 Attestation Verifier"]
-  end
-
-  subgraph Hosting["Cloud-Portable Production Runtime"]
-    Live["Live Commercial Hosting\nhttps://tacservice.in"]
-  end
-
-  Core --> Live
-  Ops -->|"Encrypted Vault Snapshots"| Vault["Cloudflare R2 Vault"]
-  Mon -->|"Signed Attestation Verification"| Vault
-```
+<p align="center">
+  <img src="assets/architecture-boundary.png" alt="TAC-XPRESS Production Architecture and Isolated Repository Boundaries" width="100%" />
+</p>
 
 - **Server-First Proprietary Boundary:** All freight pricing calculations, dimensional weight formulas, statutory GST invoice sequencing, payment HMAC signature validation, database queries, and messaging relays execute exclusively server-side and are never bundled into public client JavaScript.
 - **Infrastructure Portability:** Core services rely on standard PostgreSQL connections, HTTPS webhooks, S3-compatible object storage, and containerized browser PDF rendering so production hosting can run seamlessly on Vercel serverless infrastructure or dedicated Linux VPS nodes (Docker + Caddy reverse proxy).
@@ -155,6 +137,6 @@ flowchart LR
   <p>
     <strong>TAC-XPRESS</strong> &middot; Tapan Associate Cargo Service
     <br />
-    Developed and copyrighted by <strong>Oliver Oinam</strong>. All rights reserved. See <a href="LICENSE">LICENSE</a> and <a href="SECURITY.md">SECURITY.md</a>.
+    All rights reserved. See <a href="LICENSE">LICENSE</a> and <a href="SECURITY.md">SECURITY.md</a>.
   </p>
 </div>

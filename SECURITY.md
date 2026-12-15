@@ -1,6 +1,6 @@
 # Security Policy
 
-**TAC-XPRESS** (`https://tacservice.in`), built and operated under the proprietary ownership of **Oliver Oinam**, treats cargo data integrity, financial security, and source-code protection as foundational operational requirements.
+**TAC-XPRESS** (`https://tacservice.in`) treats cargo data integrity, financial security, and source-code protection as foundational operational requirements.
 
 ## Scope & Private Infrastructure
 

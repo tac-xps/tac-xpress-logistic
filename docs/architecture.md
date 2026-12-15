@@ -1,39 +1,12 @@
 # System Architecture
 
-**Author & Copyright Holder:** Oliver Oinam
-
 TAC-XPRESS is architected as a modular commercial freight platform with clear boundaries between public presentation, private runtime business logic, isolated backup capture, and independent backup monitoring.
 
 ## 1. Multi-Repository Isolation Model
 
 Rather than mixing operational secrets or exposing business rules in one public codebase, the platform operates across strict repository tiers:
 
-```mermaid
-flowchart TB
-  Showcase["tac-xpress-logistic (Public Showcase)\nDocumentation, Architecture Diagrams, Visual Brand Assets"]
-
-  subgraph CoreOrg["Private Operational Repositories (tac-xps)"]
-    App["tac-xpress (Private)\nNext.js 16 Full-Stack Platform\nPublic Site, Tracking, Checkout, Dashboard & Driver App"]
-    Ops["tac-xpress-ops (Private)\nEncrypted Restic Backup Capture & Schema Baseline"]
-    Mon["tac-xpress-monitor (Private)\nRead-Only Ed25519 Signature & Freshness Monitor"]
-  end
-
-  subgraph Services["Managed Cloud Infrastructure"]
-    DB["PostgreSQL + Private Object Storage"]
-    Payments["Razorpay Payment Gateway"]
-    Comms["WhatsApp Relay & Transactional Email"]
-    Security["Arcjet Edge Protection & Sentry Telemetry"]
-    R2["Cloudflare R2 Encrypted Backup Vault"]
-  end
-
-  App --> DB
-  App --> Payments
-  App --> Comms
-  App --> Security
-  Ops --> DB
-  Ops --> R2
-  Mon --> R2
-```
+![TAC-XPRESS Production Architecture and Isolated Repository Boundaries](../assets/architecture-boundary.png)
 
 ### Why Separate Repositories Exist
 - **Intellectual Property Protection:** Proprietary freight weight algorithms, GST invoicing workflows, role-based guards, and UI source files stay private inside `tac-xpress`.

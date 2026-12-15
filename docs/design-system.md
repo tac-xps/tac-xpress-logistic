@@ -1,7 +1,5 @@
 # Design System & Brand Identity
 
-**Author & Copyright Holder:** Oliver Oinam
-
 TAC-XPRESS implements a precision industrial aesthetic pairing **Nordic Lagom** clarity with **Japanese Technical Illustration** and strict straight-line geometry.
 
 ## 1. Universal Straight-Line Geometry

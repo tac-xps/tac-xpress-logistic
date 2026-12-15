@@ -1,7 +1,5 @@
 # Security & Reliability
 
-**Author & Copyright Holder:** Oliver Oinam
-
 TAC-XPRESS combines defense-in-depth application security with continuous automated verification before any release reaches production.
 
 ## 1. Authentication & Role Governance

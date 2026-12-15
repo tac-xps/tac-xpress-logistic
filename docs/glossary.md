@@ -1,7 +1,5 @@
 # Logistics & Domain Glossary
 
-**Author & Copyright Holder:** Oliver Oinam
-
 Canonical terminology shared across TAC-XPRESS customer surfaces, hub operations, billing workflows, and documentation.
 
 - **Network & Primary Hubs:** TAC-XPRESS supports nationwide All-India air and surface freight bookings anchored around its flagship operational hubs in **New Delhi (`DEL`, state code `07`)** and **Imphal (`IMF`, state code `14`)**.
