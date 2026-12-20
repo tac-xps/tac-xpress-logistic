@@ -1,0 +1,4 @@
+# Preserve high-resolution raw branding source packs on disk without committing multi-MB masters
+/assets/production_logo/
+/assets/mascot_logo/
+/assets/mascot-full/
