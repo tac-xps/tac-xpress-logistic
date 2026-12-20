@@ -1,8 +1,8 @@
 <div align="center">
   <p>
-    <a href="https://tacservice.in"><img src="assets/lighter_logo.png" alt="TAC-XPRESS logo" height="60" /></a>
+    <a href="https://tacservice.in"><img src="assets/tx_logo.svg" alt="TAC-XPRESS logo" height="56" /></a>
     &nbsp;&nbsp;&nbsp;&nbsp;
-    <a href="assets/tac_logo.svg"><img src="assets/tac_logo.svg" alt="TAC-XPRESS teddy mascot" height="76" /></a>
+    <a href="assets/tac-mascot-full-256h.webp"><img src="assets/tac-mascot-full-256h.webp" alt="TAC-XPRESS teddy mascot" height="76" /></a>
   </p>
   <h1 style="margin: 8px 0 4px;">TAC / XPRESS Logistics Platform</h1>
   <p>
@@ -133,7 +133,7 @@ TAC-XPRESS separates public presentation from private operational control and di
 ---
 
 <div align="center">
-  <img src="assets/tac_logo.svg" alt="TAC-XPRESS mascot" height="68" />
+  <img src="assets/tac-mascot-head.svg" alt="TAC-XPRESS mascot emblem" height="64" />
   <p>
     <strong>TAC-XPRESS</strong> &middot; Tapan Associate Cargo Service
     <br />
