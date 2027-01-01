@@ -95,7 +95,7 @@ Business math is isolated inside side-effect-free, network-free modules tested e
 
 | Module | Responsibility |
 | :--- | :--- |
-| `lib/stem/freight.ts` | Volumetric weight (`Air: L x W x H x pcs / 5000`, `Surface: / 4500`), chargeable weight, fuel surcharges, integer-paise GST splits, and invoice totals |
+| `lib/stem/freight.ts` | Volumetric weight (`Air: IATA 6000 / legacy 5000`, `Surface: 5000 / legacy 4500` via `resolveStoredVolumetricDivisor()`), chargeable weight, fuel surcharges, integer-paise GST splits, and invoice totals |
 | `lib/stem/eway-bill.ts` | Statutory Indian e-way bill threshold checks and compliance formatting |
 | `lib/stem/flight-telemetry.ts` | Deterministic corridor distance, flight lane interpolation, and ETA helpers |
 | `lib/stem/color-science.ts` | Perceptual OKLCH contrast and luminance utilities for token verification |
