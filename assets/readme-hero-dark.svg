@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" fill="none">
+  <defs>
+    <pattern id="grid-dark" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Base Elevated Charcoal Surface -->
+  <rect x="0" y="0" width="1200" height="300" fill="#161719"/>
+  <rect x="0" y="0" width="1200" height="300" fill="url(#grid-dark)"/>
+
+  <!-- Sharp Outer Hairline & Top Accent Rail -->
+  <rect x="0.5" y="0.5" width="1199" height="299" stroke="#3a3c3f" stroke-width="1"/>
+  <rect x="0" y="0" width="1200" height="3" fill="#0666F5"/>
+  <rect x="0" y="0" width="132" height="3" fill="#FF7900"/>
+
+  <!-- Top Telemetry Bar -->
+  <rect x="1" y="3" width="1198" height="36" fill="#1f2022"/>
+  <line x1="1" y1="39.5" x2="1199" y2="39.5" stroke="#3a3c3f" stroke-width="1"/>
+
+  <rect x="28" y="16" width="6" height="6" fill="#0666F5"/>
+  <text x="42" y="25" fill="#e8eaed" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="0.4">TAC-XPRESS // PRODUCTION ENGINEERING SHOWCASE</text>
+
+  <text x="1172" y="25" fill="#9ea3aa" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" text-anchor="end">DEL (07)  &#8644;  IMF (14)  |  LIVE: tacservice.in</text>
+
+  <!-- Canonical TX 3-Path Vector Monogram -->
+  <g transform="translate(28, 70) scale(0.088) translate(-180.3, -420.6875)">
+    <path fill="#FF7900" d="M841 446H1000V556L957 599V537L855 646L797 573L874 498H794Z"/>
+    <path fill="#FF7900" d="M848 684L1008 896H840L760 782Z"/>
+    <path fill="#0666F5" d="M276 449H702L855 646L647 896H479L692 648L618 554H541L446 896H281L395 557H207Z"/>
+  </g>
+
+  <!-- Brand Lockup & Positioning -->
+  <text x="122" y="106" fill="#f4f5f7" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="38" font-weight="800" letter-spacing="-0.8">TAC</text>
+  <polygon points="205,78 211,78 201,108 195,108" fill="#FF7900"/>
+  <text x="219" y="106" fill="#7aa8ff" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="38" font-weight="800" letter-spacing="-0.4">XPRESS</text>
+
+  <text x="28" y="144" fill="#d5d8de" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="16" font-weight="500">Server-authoritative air cargo, surface freight, warehouse custody, and statutory GST billing.</text>
+  <text x="28" y="168" fill="#9ea3aa" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">Next.js 16.4.6  |  React 19  |  TypeScript Strict  |  Tailwind CSS v4  |  Drizzle ORM  |  Supabase Mumbai</text>
+
+  <!-- Right Corridor Status Block -->
+  <rect x="892" y="68" width="280" height="98" fill="#252628" stroke="#3a3c3f" stroke-width="1"/>
+  <rect x="892" y="68" width="280" height="2" fill="#0666F5"/>
+  <text x="910" y="92" fill="#9ea3aa" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" letter-spacing="0.8">NETWORK TOPOLOGY</text>
+  <text x="910" y="118" fill="#f4f5f7" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="700">New Delhi &#8644; Imphal</text>
+  <text x="910" y="138" fill="#9ea3aa" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="12">All-India freight bookings &amp; tracking</text>
+  <rect x="910" y="149" width="7" height="7" fill="#52c48c"/>
+  <text x="924" y="156" fill="#52c48c" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="600">4-REPO SEPARATED TRUST MODEL</text>
+
+  <!-- Bottom Sharp KPI Strip (6 Tiles) -->
+  <g transform="translate(28, 200)">
+    <rect x="0" y="0" width="182" height="72" fill="#252628" stroke="#3a3c3f" stroke-width="1"/>
+    <text x="16" y="25" fill="#9ea3aa" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10">APP ROUTER</text>
+    <text x="16" y="54" fill="#f4f5f7" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="24" font-weight="700">52</text>
+    <text x="54" y="54" fill="#b4b9c2" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="12">Pages</text>
+
+    <rect x="192" y="0" width="182" height="72" fill="#252628" stroke="#3a3c3f" stroke-width="1"/>
+    <text x="208" y="25" fill="#9ea3aa" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10">API SURFACE</text>
+    <text x="208" y="54" fill="#f4f5f7" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="24" font-weight="700">24</text>
+    <text x="246" y="54" fill="#b4b9c2" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="12">Route Handlers</text>
+
+    <rect x="384" y="0" width="182" height="72" fill="#252628" stroke="#3a3c3f" stroke-width="1"/>
+    <text x="400" y="25" fill="#9ea3aa" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10">POSTGRES SCHEMA</text>
+    <text x="400" y="54" fill="#f4f5f7" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="24" font-weight="700">39</text>
+    <text x="438" y="54" fill="#b4b9c2" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="12">Drizzle Tables</text>
+
+    <rect x="576" y="0" width="182" height="72" fill="#252628" stroke="#3a3c3f" stroke-width="1"/>
+    <text x="592" y="25" fill="#9ea3aa" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10">UNIT &amp; PGLITE</text>
+    <text x="592" y="54" fill="#FF9838" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="24" font-weight="700">220</text>
+    <text x="644" y="54" fill="#b4b9c2" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="12">Test Suites</text>
+
+    <rect x="768" y="0" width="182" height="72" fill="#252628" stroke="#3a3c3f" stroke-width="1"/>
+    <text x="784" y="25" fill="#9ea3aa" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10">E2E + WCAG AA</text>
+    <text x="784" y="54" fill="#7aa8ff" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="24" font-weight="700">14</text>
+    <text x="822" y="54" fill="#b4b9c2" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="12">Playwright Specs</text>
+
+    <rect x="960" y="0" width="184" height="72" fill="#252628" stroke="#3a3c3f" stroke-width="1"/>
+    <text x="976" y="25" fill="#9ea3aa" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10">EDGE &amp; DB REGION</text>
+    <text x="976" y="53" fill="#52c48c" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="19" font-weight="700">bom1</text>
+    <text x="1032" y="53" fill="#b4b9c2" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">ap-south-1</text>
+  </g>
+</svg>
