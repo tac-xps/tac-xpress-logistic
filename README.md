@@ -3,222 +3,265 @@
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/tx_logo_dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="assets/tx_logo.svg" />
-      <img src="assets/tx_logo.svg" alt="TAC-XPRESS corporate mark" width="112" />
+      <img src="assets/tx_logo_dark.svg" alt="TAC-XPRESS corporate mark" width="124" />
     </picture>
   </a>
 </p>
 
 <h1 align="center">TAC-XPRESS</h1>
 
-<p align="center"><strong>The engineering behind every shipment.</strong></p>
-<p align="center">Commercial air cargo, surface freight, warehouse custody, statutory billing, and last-mile delivery—unified in one server-authoritative platform.</p>
-<p align="center">New Delhi (DEL) | Imphal (IMF) | All-India Freight Network</p>
+<p align="center"><strong>Server-authoritative air cargo, surface freight, warehouse custody, and statutory GST billing.</strong></p>
+<p align="center">Anchored on <strong>New Delhi (DEL, 07)</strong> and <strong>Imphal (IMF, 14)</strong> with nationwide All-India bookings.</p>
+
+<p align="center">
+  <a href="https://tacservice.in"><img src="https://img.shields.io/badge/LIVE-tacservice.in-0666F5?style=flat-square" alt="Live Platform" /></a>
+  <img src="https://img.shields.io/badge/Next.js-16.4.6-161719?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js 16.4.6" />
+  <img src="https://img.shields.io/badge/React-19.2.4-252628?style=flat-square&logo=react&logoColor=61DAFB" alt="React 19.2.4" />
+  <img src="https://img.shields.io/badge/TypeScript-Strict-0666F5?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript Strict" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-v4-006B70?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS v4" />
+  <img src="https://img.shields.io/badge/Drizzle_ORM-39_Tables-252628?style=flat-square&logo=drizzle&logoColor=C5F74F" alt="Drizzle ORM 39 Tables" />
+  <img src="https://img.shields.io/badge/Region-Mumbai_bom1_%2F_ap--south--1-006B70?style=flat-square" alt="Mumbai Region" />
+  <img src="https://img.shields.io/badge/Vitest-220_Suites-FF7900?style=flat-square&logo=vitest&logoColor=white" alt="220 Vitest Suites" />
+  <img src="https://img.shields.io/badge/Playwright-14_E2E_%2B_Axe-0666F5?style=flat-square&logo=playwright&logoColor=white" alt="14 Playwright E2E and Axe Specs" />
+</p>
 
 <p align="center">
   <a href="https://tacservice.in">Live Platform</a> &nbsp;|&nbsp;
-  <a href="#actual-product-experience">Product Evidence</a> &nbsp;|&nbsp;
-  <a href="#distinctive-engineering-contributions">Engineering</a> &nbsp;|&nbsp;
+  <a href="#dark-mode-product-showcase">Showcase</a> &nbsp;|&nbsp;
+  <a href="#repository-ecosystem">Repositories</a> &nbsp;|&nbsp;
   <a href="#production-architecture">Architecture</a> &nbsp;|&nbsp;
-  <a href="#documentation-and-governance">Documentation</a>
+  <a href="#api-data-model-and-stem-engine">API &amp; Schema</a> &nbsp;|&nbsp;
+  <a href="#distinctive-engineering-contributions">Engineering</a> &nbsp;|&nbsp;
+  <a href="#security-continuity-and-verification">Security &amp; QA</a> &nbsp;|&nbsp;
+  <a href="#documentation-index">Docs</a>
 </p>
 
 [![Illustrated TAC-XPRESS freight terminal showing air cargo and surface freight operations](assets/banner_dashboard.webp)](https://tacservice.in)
 
 ## Overview
 
-Freight operations routinely break at the seams between booking spreadsheets, warehouse scans, GST invoicing, payment confirmation, and field delivery. **TAC-XPRESS** (`https://tacservice.in`) replaces those disconnected tools with a single commercial logistics platform anchored on flagship hubs in **New Delhi (`DEL`)** and **Imphal (`IMF`)** while supporting nationwide All-India bookings.
+Commercial freight breaks down between booking spreadsheets, warehouse scans, statutory GST invoicing, manifest loading, and last-mile delivery. **TAC-XPRESS** (`https://tacservice.in`) unifies those workflows into a single server-authoritative platform built for operators, dispatchers, warehouse teams, drivers, and consignors across India.
 
-For customers, the platform delivers transparent freight estimation, live Server-Sent Events (SSE) parcel tracking without exposing internal data, and mobile-first online settlement. For operations teams and drivers, it enforces transactional invoice-first booking, barcode-backed custody transfers, consolidated manifests, and immutable electronic proof of delivery (ePoD).
+> This repository ([`tac-xps/tac-xpress-logistic`](https://github.com/tac-xps/tac-xpress-logistic)) is the **public engineering showcase and architectural audit reference** for TAC-XPRESS. Runtime application code, database credentials, webhook signing keys, and backup secrets stay isolated inside private repositories under [`tac-xps`](https://github.com/tac-xps).
 
-> This repository (`tac-xps/tac-xpress-logistic`) is the official public product and engineering showcase for TAC-XPRESS. It presents verified architecture, design standards, and sanitized product evidence; it does not distribute the proprietary application or operational credentials.
+| Verified Footprint (`tac-xpress` `main` @ `17b139c`) | Count | Scope |
+| :--- | :--- | :--- |
+| **App Router Pages** | `52` | Public site, tracking, staff operations center, driver mobile portal, documents |
+| **API Route Handlers** | `24` | Auth, documents/PDF, lookups, fleet telemetry, webhooks, cron recovery, health |
+| **Server Action Modules** | `22` | Zod-validated mutations with live database-role authorization |
+| **PostgreSQL Tables (Drizzle ORM)** | `39` | 7 bounded domains on Supabase Mumbai (`ap-south-1`) |
+| **Automated Verification** | `220` + `14` | `220` Vitest unit/PGlite suites + `14` Playwright E2E/Axe WCAG specs |
+| **Hosting & Edge Region** | `bom1` | Vercel Mumbai co-located with Supabase Mumbai (`ap-south-1`) |
 
-## Actual product experience
+## Dark-mode product showcase
 
-Every screenshot below is captured directly from the running TAC-XPRESS Next.js application using zero-PII public routes and synthetic sandbox records.
+Every capture below comes directly from the live **Elevated Charcoal Dark Mode** (`#161719` canvas, `#212224` chrome, `#252628` cards, sharp `0px` `rounded-none` industrial geometry) running at `https://tacservice.in`.
+
+### Operations Control Center (`/dashboard`)
+
+![TAC-XPRESS Operations Control Center dashboard in Elevated Charcoal Dark Mode](assets/screenshots/app-dashboard-dark.webp)
+
+Unified hub workspace featuring sticky navigation chrome, hub-scoped badge (`Hub: DEL-IMF`), command palette search (`Ctrl K`), quick barcode scan launcher, operational shortcuts (`Book & invoice`, `Build a manifest`, `Scan & update`, `Analytics`, `Messages & delivery`), and live corridor telemetry.
+
+### Public Landing & Corridor Hero (`/`)
+
+![TAC-XPRESS public landing hero in dark mode with Cobalt active navigation and Track CTA](assets/screenshots/app-hero-dark.webp)
+
+Custom scroll-driven Hero V2 engine paired with the sharp-geometry navigation rail, Cobalt active indicator, solid Royal Cobalt `Track a shipment` CTA, Meitei Mayek wordmark, and reduced-motion static fallback.
+
+### Staff Gateway & Mobile Barcode Terminal
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <img src="assets/screenshots/app-hero-desktop.webp" alt="Live TAC-XPRESS desktop landing hero with Production Logo v2 navbar and Teddy chat launcher" width="100%" />
+    <td width="68%" valign="top">
+      <img src="assets/screenshots/app-signin-dark.webp" alt="TAC-XPRESS staff operations gateway in dark mode with Passkey and credential authentication" width="100%" />
       <br />
-      <strong>Public Landing &amp; Hero V2 (<code>/</code>)</strong> — Scroll-driven windshield cinema, proportional Meitei Mayek wordmark, instant tracking/booking CTAs, and Teddy support dock.
+      <strong>Staff Operations Gateway (<code>/signin</code>)</strong>: Provisioned-only access (public self-registration disabled) supporting email/password credentials, FIDO2/WebAuthn hardware passkeys, TOTP authenticator MFA, and single-use recovery codes.
     </td>
-    <td width="50%" valign="top">
-      <img src="assets/screenshots/app-checkout-sandbox.webp" alt="TAC-XPRESS synthetic sandbox invoice checkout interface" width="100%" />
+    <td width="32%" valign="top" align="center">
+      <img src="assets/screenshots/app-tracking-mobile-dark.webp" alt="Isolated iPhone frame displaying TAC-XPRESS dark-mode tracking and barcode scanner station" width="230" />
       <br />
-      <strong>Online Settlement (<code>/pay</code>, synthetic sandbox)</strong> — Razorpay checkout for UPI, cards, and netbanking with zero-radius Nordic Mineral layout and server <code>HMAC-SHA256</code> verification.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <img src="assets/screenshots/app-signin-desktop.webp" alt="TAC-XPRESS staff operations gateway with WebAuthn passkey sign-in" width="100%" />
-      <br />
-      <strong>Staff &amp; Driver Gateway (<code>/signin</code>)</strong> — Provisioned access only (public self-registration disabled), supporting credentials and FIDO2/WebAuthn Passkeys.
-    </td>
-    <td width="50%" valign="top" align="center">
-      <img src="assets/screenshots/app-tracking-mobile.webp" alt="TAC-XPRESS mobile shipment tracking interface on 390px viewport" width="240" />
-      <br />
-      <strong>Mobile Tracking (<code>/track</code>, 390px)</strong> — Progressive invoice/AWB lookup with PII-redacted live milestone projection.
+      <strong>Mobile Scanner Station (<code>/dashboard/tracking</code>)</strong>: Touch-first dark-mode barcode terminal with camera scan, HID scanner input, quick AWB references, and offline-tolerant receiving queue.
     </td>
   </tr>
 </table>
 
-*Authenticated staff dashboard, invoice wizard, warehouse scanning, and driver mobile captures are intentionally omitted here until captured against a dedicated synthetic staging dataset.*
+## Repository ecosystem
+
+TAC-XPRESS is intentionally split across **four purpose-built repositories** under [`tac-xps`](https://github.com/tac-xps) so documentation, production business logic, backup capture credentials, and read-only verification keys never mix.
+
+| Repository | Visibility | Role & Contents |
+| :--- | :--- | :--- |
+| **[`tac-xps/tac-xpress-logistic`](https://github.com/tac-xps/tac-xpress-logistic)** | **Public** | Official engineering showcase, architecture diagrams, API and schema audit docs, design standards, and live dark-mode UI evidence |
+| **[`tac-xps/tac-xpress`](https://github.com/tac-xps/tac-xpress)** | **Private** | Production Next.js 16.4.6 commercial platform: 52 pages, 24 API routes, 22 Server Action modules, 39 Postgres tables, pure STEM freight engine, GST invoicing, LeminAI/WPBox WhatsApp, driver mobile portal, 220 Vitest + 14 Playwright specs |
+| **[`tac-xps/tac-xpress-ops`](https://github.com/tac-xps/tac-xpress-ops)** | **Private** | Standalone encrypted Restic offsite backup capture (`tac-xpress-vault`) with conditional object-storage leases, `--env-only --no-prune` discipline, and Ed25519 completion attestations |
+| **[`tac-xps/tac-xpress-monitor`](https://github.com/tac-xps/tac-xpress-monitor)** | **Private** | Isolated passwordless read-only verifier (`zod` sole runtime dependency) validating Ed25519 signatures, R2 snapshot freshness, ciphertext inventory, and dead-man's switch heartbeats with zero DB or decryption keys |
+
+### What stays private vs. what auditors can review here
+
+| Kept private (security & IP) | Exposed here for client & engineer audit |
+| :--- | :--- |
+| Database credentials, service-role keys, webhook secrets | Full 4-repository trust boundary and credential isolation model |
+| Proprietary GST issuer business logic & client PII | Complete inventory of all **24 API routes** and **39 Postgres tables** |
+| Restic vault passphrases and Ed25519 signing keys | Pure **Freight STEM** formulas, state machines, and RBAC invariants |
+| Live customer invoices, phone numbers, and staff records | Real dark-mode production captures, CI quality gates, and security policy |
+
+## Production architecture
+
+![Infrastructure of Trust: Japanese industrial architectural illustration representing TAC-XPRESS's four separated software responsibilities](assets/infrastructure-of-trust.webp)
+
+*Infrastructure of Trust: architectural metaphor separating public showcase (left), commercial operations core (center-left), encrypted backup vault (center-right), and independent read-only monitor (right).*
+
+```mermaid
+flowchart TB
+  subgraph Clients["Clients & Field Operators"]
+    Pub["Customer Browser\n(/, /track)"]
+    Staff["Staff Workspace\n(/dashboard)"]
+    Driver["Driver Mobile Portal\n(/driver)"]
+  end
+
+  subgraph Edge["Vercel Mumbai (bom1)"]
+    Proxy["proxy.ts\nArcjet Shield, Bot Defense & Rate Limit"]
+    App["Next.js 16.4.6 App Router\n52 Pages | 24 APIs | 22 Server Actions"]
+    PDF["Server Vector PDF\npuppeteer-core + @sparticuz/chromium"]
+  end
+
+  subgraph Data["Supabase Mumbai (ap-south-1)"]
+    Auth["Supabase Auth + Auth.js v5\nWebAuthn Passkeys & TOTP MFA"]
+    PG[("PostgreSQL (Drizzle ORM)\n39 Tables | Transactional Locks")]
+    Storage["Private Object Storage\nPDFs, Labels, Avatars, ePoD"]
+  end
+
+  subgraph External["External Relays & AI"]
+    WA["WhatsApp Relay\nLeminAI / WPBox"]
+    Email["Transactional Email\nResend"]
+    AI["Support AI Triage\nOpenRouter + AI SDK"]
+    Obs["Observability\nSentry + PostHog"]
+  end
+
+  subgraph Continuity["Isolated Backup Plane (GitHub Free)"]
+    Ops["tac-xpress-ops\nRestic Vault + Ed25519 Attestation"]
+    Vault[("Cloudflare R2\ntac-xpress-vault")]
+    Mon["tac-xpress-monitor\nRead-Only Ed25519 Verifier"]
+  end
+
+  Pub --> Proxy
+  Staff --> Proxy
+  Driver --> Proxy
+  Proxy --> App
+  App --> Auth
+  App --> PG
+  App --> Storage
+  App --> PDF
+  App --> WA
+  App --> Email
+  App --> AI
+  App -.-> Obs
+  Ops -. "encrypted dump" .-> PG
+  Ops --> Vault
+  Mon -. "object read-only + sig check" .-> Vault
+```
+
+See [System Architecture](docs/architecture.md) for layering rules, request authorization flow, and hosting portability.
+
+## API, data model, and STEM engine
+
+The full engineering audit reference lives in **[docs/api-and-data-model.md](docs/api-and-data-model.md)**. High-level breakdown:
+
+- **24 API Route Handlers** across 7 boundaries: Auth & Session (`/api/auth/[...nextauth]`), Documents & Print (`/api/documents`, `/api/documents/download`, `/api/public/invoice-pdf`, `/api/manifests/[id]/print`, `/api/cargo-documents/[entity]/[id]`, `/api/staff-avatar/[id]`), Operational Lookups (`/api/customers`, `/api/customers/[id]/invoice-profile`, `/api/dashboard/search`, `/api/drivers`, `/api/hubs`, `/api/pincodes/search`, `/api/vehicles`, `/api/workspace-activity`), Fleet Telemetry (`/api/fleet/telemetry`), Support AI (`/api/chat`), Signed Webhooks (`/api/webhooks/carrier`, `/api/webhooks/posthog-alerts`, `/api/webhooks/whatsapp`), Scheduled Cron Recovery (`/api/cron/cleanup`, `/api/cron/communications`, `/api/cron/sla-check`), and Health (`/api/health`).
+- **39 PostgreSQL Tables** organized into 7 bounded domains: Identity & MFA (`5`), Core Freight & Multi-Package Custody (`6`), Consolidated Manifests & Handoffs (`7`), Statutory GST Billing & Counters (`3`), Fleet, Hubs & PIN Network (`6`), Communications, WhatsApp & Support (`7`), and Durable Jobs & DLQ (`5`).
+- **Pure Freight STEM Engine (`lib/stem/`):** Side-effect-free modules (`freight.ts`, `eway-bill.ts`, `flight-telemetry.ts`, `color-science.ts`) computing volumetric weight (`Air: /5000`, `Surface: /4500`), chargeable weight, fuel surcharges, e-way bill thresholds, and GST strictly in integer paise on the server.
 
 ## Platform capabilities
-
-TAC-XPRESS serves four operational audiences across six integrated routes (detailed in [Platform Surfaces](docs/platform-surfaces.md)):
-
-- **Customer Surfaces (`/`, `/track`, `/pay`):** All-India PIN lookup, volumetric/actual weight estimation, live SSE tracking, Razorpay checkout where enabled, WhatsApp receipts, and AI-assisted support triage.
-- **Operations Control Center (`/dashboard`):** Invoice-first booking, consolidated air and surface manifests, customer ledgers, hub and fleet management, SLA monitoring, and dead-letter queue (DLQ) job replay.
-- **Warehouse & Field Mobility (`/dashboard/warehouse`, `/driver`):** HID keyboard-wedge and mobile camera barcode scanning, batch receiving, offline scan queues, scoped driver runs, COD checks, and ePoD signature capture.
-- **Statutory Documents (`/invoice/[id]`):** Delhi (`07`) and Manipur (`14`) GST Tax Invoices, `0%` Bills of Supply, selectable vector A4 PDFs, and barcoded `4×3` thermal shipping labels.
 
 <table>
   <tr>
     <td width="50%" align="center">
       <img src="assets/hero-console.webp" alt="Operations control console editorial illustration" width="100%" />
       <br />
-      <strong>Operations Control</strong> — Dispatch, manifests, and billing
+      <strong>Operations Control</strong>: Invoice-first booking, direct manifest push, hub-scoped RBAC, and financial edit locks
     </td>
     <td width="50%" align="center">
       <img src="assets/fleet-air.webp" alt="Express air cargo editorial illustration" width="100%" />
       <br />
-      <strong>Express Air Cargo</strong> — Priority belly and freighter lanes
+      <strong>Express Air Cargo</strong>: Priority DEL to IMF and nationwide air freight lanes with thermal 4x3 barcoded labels
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
       <img src="assets/fleet-surface.webp" alt="Surface linehaul convoy editorial illustration" width="100%" />
       <br />
-      <strong>Surface Linehaul</strong> — Scheduled multi-hub container transit
+      <strong>Surface Linehaul</strong>: Multi-customer consolidated manifests with container and leg custody tracking
     </td>
     <td width="50%" align="center">
       <img src="assets/how-barcode-telemetry.webp" alt="Warehouse barcode intake editorial illustration" width="100%" />
       <br />
-      <strong>Warehouse Intake</strong> — Hardware and mobile barcode custody
+      <strong>Warehouse Intake</strong>: HID keyboard-wedge and mobile camera scanning with offline queue reconciliation
     </td>
   </tr>
 </table>
 
-*Editorial illustrations express TAC-XPRESS's industrial brand universe; they are not application screenshots or depictions of company-owned physical facilities.*
-
-## Complete shipment lifecycle
-
-Every consignment follows an explicit, server-enforced custody sequence rather than ad-hoc status edits:
-
-1. **Inquiry & Estimation:** Shippers calculate chargeable weight and submit structured booking requests.
-2. **Invoice-First Registration:** Staff create shipment, GST invoice, and ledger records atomically inside one database transaction.
-3. **Warehouse Intake:** Parcels receive barcoded thermal labels and enter custody via HID or camera scans.
-4. **Manifest Consolidation:** Compatible consignments group into pickup, air/surface linehaul, or delivery manifests.
-5. **Corridor Progression:** Departure and arrival checkpoints advance corridor legs (`pending` -> `in_transit` -> completed) and move the shipment from `pending` to `in-transit`.
-6. **Delivery & Immutability Lock:** Drivers confirm applicable COD balances, capture ePoD signatures, and transition the shipment to terminal `delivered` status—blocking further checkpoint mutation.
-
-See [Shipment Lifecycle](docs/shipment-lifecycle.md) for canonical state rules.
+*Editorial illustrations represent TAC-XPRESS's industrial design language; they are not photographs of owned physical facilities.*
 
 ## Distinctive engineering contributions
 
-### Transactional invoice-first booking & custody locks
+- **Transactional Invoice-First Booking & Hub RBAC:** Atomic PostgreSQL transactions sequence statutory Delhi (`07`) and Manipur (`14`) invoice series alongside shipment creation and idempotency keys. Hub-scoped RBAC restricts staff to their assigned origin office and locks financial fields (charges, GST, mark-as-paid) to admins.
+- **Direct Invoice-to-Manifest Dispatch:** Staff link invoices directly into location-scoped manifests from the invoice table action menu with live status indicators (`No`, `In manifest`, `Dispatched`), keeping shipments as the clean backing transport record.
+- **Manual Invoice WhatsApp + Automated Self-Pickup Alerts:** Invoice WhatsApp sends remain strictly manual to eliminate duplicates, while warehouse arrival statuses (**Singjamei Warehouse, Imphal** and **Kotla Warehouse, New Delhi**) and live delivery runs trigger approved LeminAI/WPBox WhatsApp templates automatically.
+- **Straight-Line Corridor Public Tracking (`/track`):** Zero-PII public lookup displaying a Nordic Mineral straight-line Cobalt rail, `Air Cargo` / `Surface Cargo` mode icon, upright `IST` timestamps, multi-package progress summary, and vertical mobile stepper.
+- **Offline-Tolerant Warehouse Scanning:** Hardware HID scanners and mobile cameras (`html5-qrcode`) buffer scans during brief dock connectivity drops and sync with duplicate-scan protection on reconnect.
+- **Selectable Vector A4 PDFs & 4x3 Thermal Labels:** Server-rendered headless Chromium (`puppeteer-core` / `@sparticuz/chromium`) produces crisp, copyable (`select-text`) Tax Invoices, Bills of Supply, and barcoded labels stored in private Supabase Storage.
+- **Nordic Mineral V3.1 & Elevated Charcoal Dark Mode:** Strict `0px` straight-line geometry (`rounded-none`), Tailwind CSS v4 + `tw-animate-css@1.5.0`, **Inter** + tabular **Geist Mono** typography, proportional Meitei Mayek wordmark, and calibrated dark surfaces (`#161719` canvas, `#212224` chrome, `#252628` cards, opaque hover).
+- **Custom V2 Cinematic Scroll Engine:** Demand-driven `rAF` scroll damping, monotone cubic interpolation, `359/24` EOF seek ceiling, single-source responsive media delivery, and static reduced-motion fallback. See [Cinematic Scroll Engine](docs/cinematic-engine.md).
 
-- **Problem:** Separating booking, invoice numbering, and custody updates risks duplicate invoices, numbering gaps, and post-delivery tampering.
-- **Architectural decision:** Enforce invoice-first creation and checkpoint state transitions exclusively inside server-side PostgreSQL transactions with idempotency keys.
-- **Implementation:** Pure freight STEM formulas compute chargeable weight and GST on the server; Drizzle transactions sequence statutory Delhi (`07`) and Manipur (`14`) series atomically, and delivered shipments reject subsequent checkpoint writes.
-- **Business benefit:** Consistent revenue ledgers and tamper-resistant delivery proof across hubs.
-- **Verification evidence:** Covered by embedded PostgreSQL (`PGlite`) transaction tests and freight STEM unit suites in `tac-xpress`.
+## Security, continuity, and verification
 
-### Offline-tolerant warehouse scanning
+- **Identity & Perimeter:** Provisioned-only staff access, live PostgreSQL current-role checks on every page/action/API route, WebAuthn Passkeys + TOTP MFA, Arcjet shield/bot/rate-limit enforcement in `proxy.ts`, and Sentry error monitoring.
+- **Isolated Backup & Monitoring Plane:** [`tac-xpress-ops`](https://github.com/tac-xps/tac-xpress-ops) captures encrypted Restic snapshots into Cloudflare R2 with Ed25519 completion attestations; [`tac-xpress-monitor`](https://github.com/tac-xps/tac-xpress-monitor) independently validates signatures and freshness without database or decryption keys; offline restore rehearsals (`rehearse:restore`) validate real recoverability.
+- **Quality Gates (verified on `tac-xpress` `main` @ `17b139c`):**
 
-- **Problem:** Warehouse bays frequently experience intermittent mobile connectivity during peak loading windows.
-- **Architectural decision:** Decouple physical barcode capture from immediate network round-trips without pretending the entire ERP works offline.
-- **Implementation:** Hardware HID scanners and mobile camera scanning (`html5-qrcode`) write to a local offline scan queue when disconnected and reconcile upon reconnection with duplicate-scan protection.
-- **Business benefit:** Uninterrupted intake throughput at loading docks while preserving server-side custody authority.
-- **Verification evidence:** Validated by warehouse intake and scan-deduplication unit tests.
+| Gate | Tooling | Verified Result |
+| :--- | :--- | :--- |
+| Type & Static Safety | `next typegen && tsc --noEmit`, ESLint, Stylelint | `0` errors |
+| Design System & Geometry | `audit:tokens`, `audit:ui`, `lint:shadcn` | `0` new violations, `0` strict errors |
+| Unit & DB Transactions | Vitest + `PGlite` embedded PostgreSQL | **`220` test files** |
+| Browser, A11y & Visual | Playwright + `@axe-core/playwright` + Chromatic | **`14` E2E specs** + Chromatic green |
+| Production Build | Next.js 16.4.6 Turbopack | All static and dynamic routes compiled |
+| Backup & Monitor CI | Dedicated Vitest suites | `6` OPS + `4` Monitor suites |
 
-### Copyable vector A4 PDFs & thermal labels
+See [Security & Reliability](docs/security-and-reliability.md), [Business Continuity](docs/business-continuity.md), and [SECURITY.md](SECURITY.md).
 
-- **Problem:** Rasterized canvas PDFs blur on print and prevent customers and accountants from copying GSTINs, AWBs, or totals.
-- **Architectural decision:** Render all statutory invoices and thermal labels server-side through headless Chromium (`puppeteer-core` / `@sparticuz/chromium`) with embedded webfonts and explicit text selectability (`select-text`).
-- **Implementation:** A4 Tax Invoices, Bills of Supply, and `4×3` barcoded labels render crisp vector typography with embedded payment checkout links and guarded download routes.
-- **Business benefit:** Audit-ready print fidelity and effortless copy-paste for finance teams.
-- **Verification evidence:** Verified by invoice document unit tests and production build route checks.
+## Technology stack
 
-### Custom V2 cinematic scroll engine
-
-- **Problem:** Autoplay background videos waste mobile bandwidth, while generic scroll-hijacking libraries fight browser compositing and cause seek flicker on high-DPI displays.
-- **Architectural decision:** Build a minimal, demand-driven scroll engine with capability-aware single-source media selection and static reduced-motion fallbacks.
-- **Implementation:** `useScrollProgress` stops its `rAF` loop at rest; `useVideoScrubber` pairs monotone cubic interpolation with throttled frame-center seeking, `preload="metadata"`, and `HeroFallback` for `prefers-reduced-motion` and `Save-Data`. Native `1080p` H.264 MP4 stays the default on desktop so high-DPI screens avoid upscaled VP9 seek jitter.
-- **Business benefit:** Cinematic brand storytelling with fast first paint and graceful degradation on constrained devices.
-- **Verification evidence:** Verified by `13` hero engine unit tests, Playwright scroll/fallback E2E specs, and Axe accessibility audits (physical mobile hardware benchmarks remain an open follow-up). See [Cinematic Scroll Engine](docs/cinematic-engine.md).
-
-### Interactive Teddy brand companion
-
-<p align="center">
-  <img src="assets/tac-mascot-full-256h.webp" alt="Teddy, the TAC-XPRESS uniformed logistics mascot" height="156" />
-</p>
-
-Teddy humanizes customer support and operations without obstructing primary workflows. `useDraggableMascot` implements pointer-based dragging with viewport clamping, `localStorage` position/visibility persistence, keyboard-accessible reset/hide controls, and `prefers-reduced-motion` compliance—pairing the full-body uniformed character with the compact vector head emblem (`assets/tac-mascot-head.svg`) on invoices, auth, and chat headers.
-
-## Production architecture
-
-![Infrastructure of Trust: Japanese industrial architectural illustration representing TAC-XPRESS's four separated software responsibilities](assets/infrastructure-of-trust.webp)
-
-*Infrastructure of Trust — editorial metaphor illustrating the separation between public showcase (left), commercial operations core (center-left), encrypted recovery vault (center-right), and independent observation facility (right).*
-
-| Repository | Architectural responsibility |
+| Layer | Technology |
 | :--- | :--- |
-| **`tac-xpress-logistic`** | Public product showcase, editorial illustrations, sanitized UI evidence, and technical documentation |
-| **`tac-xpress`** | Commercial Next.js 16 application housing public, staff, driver, billing, and integration workflows |
-| **`tac-xpress-ops`** | Standalone encrypted offsite backup capture using Restic, conditional storage leases, and Ed25519 attestations |
-| **`tac-xpress-monitor`** | Minimal `zod`-only independent verifier validating Ed25519 signatures and backup freshness with zero database or decryption keys |
+| **Framework & Language** | Next.js `16.4.6` (App Router, Turbopack), React `19.2.4`, TypeScript `5.9.3` (strict), `pnpm 9.4.0`, Node `>= 22` |
+| **Styling & UI** | Tailwind CSS `v4`, `tw-animate-css@1.5.0`, Nordic Mineral V3.1 OKLCH tokens, shadcn/ui + ReUI (`rounded-none`), Radix UI, TanStack Table v8, Motion, Recharts |
+| **Typography** | Inter (UI & headings), Geist Mono (tabular IDs, AWBs, currency, timestamps), Noto Sans Meetei Mayek |
+| **Data & Auth** | Supabase PostgreSQL (`ap-south-1` Mumbai), Drizzle ORM `0.45.2`, `postgres.js`, Zod `4.6.7`, Auth.js v5 beta, `@simplewebauthn/*`, `otpauth` |
+| **Documents & Scanning** | `puppeteer-core` + `@sparticuz/chromium`, `qrcode.react`, `react-barcode`, `html5-qrcode` |
+| **Messaging & AI** | LeminAI / WPBox (WhatsApp), Resend (email), OpenRouter + Vercel AI SDK `6` |
+| **Edge & Observability** | Vercel (`bom1` Mumbai), Arcjet, Sentry `10`, PostHog |
 
-Separating these four repositories compartmentalizes documentation, runtime business logic, backup credentials, and read-only verification keys. Repository roles express software boundaries; live visibility and access policies are audited independently. See [System Architecture](docs/architecture.md) for the C4-aligned Mermaid system map and hosting portability details.
+## Documentation index
 
-## Security, reliability, and assurance
-
-- **Application Security:** Provisioned-only staff access, per-request current-role PostgreSQL checks on every protected page/Server Action/API route, WebAuthn Passkeys + TOTP MFA, edge request screening (`proxy.ts`, Arcjet), and PII-redacted public tracking projections.
-- **Offsite Continuity (`ops` vs. `monitor` vs. restore):** `tac-xpress-ops` captures encrypted Restic snapshots and signs Ed25519 completion attestations; `tac-xpress-monitor` independently verifies signatures and freshness without holding decryption secrets; periodic offline restore rehearsals (`rehearse:restore` on disposable PostgreSQL 17) validate actual recoverability—because verification alone never proves a clean restore.
-- **Continuous Quality Verification (verified `2026-12-20` on `tac-xpress` `main` @ `a3dcb2e`):** Strict TypeScript, ESLint, Stylelint, OKLCH design-token audit (`0` violations), **`171` Vitest unit/PGlite suites**, **`13` Playwright E2E + Axe WCAG 2.1 AA specs**, Next.js 16 production build compilation, plus **`6` OPS** and **`4` Monitor** Vitest suites. Automated tests reduce regression risk; they do not claim zero defects.
-
-See [Security & Reliability](docs/security-and-reliability.md) and [Business Continuity](docs/business-continuity.md).
-
-## Technology and design identity
-
-| Architectural choice | Why it was chosen |
+| Category | Guides |
 | :--- | :--- |
-| **Next.js App Router, React, strict TypeScript** | Server-first execution keeps pricing, GST logic, and secrets out of client bundles |
-| **PostgreSQL (Supabase) + Drizzle ORM + Zod** | Transactional integrity, typed schema contracts, and runtime validation at every boundary |
-| **Tailwind CSS v4 (OKLCH), ReUI, shadcn/ui** | Perceptual light/dark parity and accessible zero-radius (`rounded-none`) industrial primitives |
-| **Auth.js, WebAuthn, TOTP, Arcjet, Sentry** | Provisioned staff identity, hardware MFA, edge abuse screening, and production error visibility |
-| **Puppeteer/Chromium, Razorpay, WhatsApp, Resend, AI SDK** | Copyable vector PDFs, signed settlement verification, and durable external communications |
-| **Vercel (`syd1`, co-located with Supabase `ap-southeast-2`)** | Low database round-trip latency with portable PostgreSQL/S3/Chromium interfaces |
-
-**Design Identity:** **Nordic Lagom restraint** meets **Japanese industrial technical illustration**—strict `0px` straight-line geometry (`rounded-none`), **Inter** + tabular **IBM Plex Mono** typography, proportional Meitei Mayek (`ꯇꯦꯛ ꯑꯦꯛ꯭ꯁꯄ꯭ꯔꯦꯁ`) brand script, and theme-aware TX vector marks. See [Design System](docs/design-system.md) and [Project Evolution](docs/project-evolution.md).
-
-## Documentation and governance
-
-Supporting documentation is organized by progressive disclosure in [docs/README.md](docs/README.md):
-
-| Diátaxis Quadrant | Guides |
-| :--- | :--- |
-| **Platform & Workflows** | [Platform Surfaces](docs/platform-surfaces.md) · [Shipment Lifecycle](docs/shipment-lifecycle.md) |
-| **Architecture & Explanation** | [System Architecture](docs/architecture.md) · [Cinematic Scroll Engine](docs/cinematic-engine.md) · [Project Evolution](docs/project-evolution.md) |
-| **Assurance & Continuity** | [Security & Reliability](docs/security-and-reliability.md) · [Business Continuity](docs/business-continuity.md) |
-| **Reference & Standards** | [Design System & Brand Identity](docs/design-system.md) · [Logistics Glossary](docs/glossary.md) |
-
-Commercial application source code, database schemas, and operational credentials are excluded from this repository. Review [LICENSE](LICENSE) for intellectual property terms and [SECURITY.md](SECURITY.md) for responsible disclosure (`ops@tac-xpress.com`).
+| **Architecture & API Audit** | [System Architecture](docs/architecture.md) &nbsp;|&nbsp; [API Routes, Data Model & STEM Engine](docs/api-and-data-model.md) &nbsp;|&nbsp; [Cinematic Scroll Engine](docs/cinematic-engine.md) |
+| **Platform & Operations** | [Platform Surfaces](docs/platform-surfaces.md) &nbsp;|&nbsp; [Shipment Lifecycle](docs/shipment-lifecycle.md) &nbsp;|&nbsp; [Project Evolution](docs/project-evolution.md) |
+| **Security & Continuity** | [Security & Reliability](docs/security-and-reliability.md) &nbsp;|&nbsp; [Business Continuity](docs/business-continuity.md) &nbsp;|&nbsp; [SECURITY.md](SECURITY.md) |
+| **Design & Reference** | [Design System](docs/design-system.md) &nbsp;|&nbsp; [Logistics Glossary](docs/glossary.md) &nbsp;|&nbsp; [Docs Index](docs/README.md) |
 
 ---
 
 <p align="center">
-  <img src="assets/tac-mascot-head.svg" alt="TAC-XPRESS Teddy mascot emblem" height="56" />
-</p>
-<p align="center">
   <strong>TAC-XPRESS</strong> | Tapan Associate Cargo Service<br />
-  The engineering behind every shipment.
+  New Delhi (DEL, 07) &nbsp;|&nbsp; Imphal (IMF, 14) &nbsp;|&nbsp; All-India Freight Network
 </p>
 <p align="center">
   <a href="https://tacservice.in">tacservice.in</a> &nbsp;|&nbsp;
   <a href="https://tacservice.in/track">Shipment Tracking</a> &nbsp;|&nbsp;
+  <a href="https://github.com/tac-xps">GitHub Org</a> &nbsp;|&nbsp;
   <a href="LICENSE">License</a> &nbsp;|&nbsp;
   <a href="SECURITY.md">Security</a>
 </p>
