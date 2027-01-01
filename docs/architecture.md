@@ -8,45 +8,45 @@ TAC-XPRESS is structured around explicit server-side domain boundaries, relation
 
 ```mermaid
 flowchart LR
-  showcase["tac-xpress-logistic\nPublic Showcase & Docs"]
-  core["tac-xpress\nCommercial Next.js 16 App"]
-  ops["tac-xpress-ops\nEncrypted Restic Backup Capture"]
-  monitor["tac-xpress-monitor\nRead-Only Ed25519 Verifier"]
-  db[("PostgreSQL / Supabase\nOperational Records")]
-  vault[("S3-Compatible Object Vault\nEncrypted Snapshots & Attestations")]
+  showcase["tac-xpress-logistic\nPublic Showcase & Audit Docs"]
+  core["tac-xpress\nPrivate Next.js 16.4.6 Core"]
+  ops["tac-xpress-ops\nPrivate Restic Backup Capture"]
+  monitor["tac-xpress-monitor\nPrivate Read-Only Verifier"]
+  db[("Supabase PostgreSQL\nMumbai ap-south-1 | 39 Tables")]
+  vault[("Cloudflare R2\ntac-xpress-vault")]
 
   core --> db
   ops -. "read-only dump" .-> db
   ops --> vault
-  monitor -. "read-only attestation & freshness check" .-> vault
+  monitor -. "Ed25519 + freshness check" .-> vault
 ```
 
-| Repository | Architectural Responsibility |
-| :--- | :--- |
-| `tac-xpress-logistic` | Public-safe product showcase, editorial illustrations, brand presentation, and technical documentation |
-| `tac-xpress` | Commercial Next.js App Router application housing customer, staff, driver, billing, and integration workflows |
-| `tac-xpress-ops` | Standalone backup capture automation using Restic, conditional object-storage leases, and Ed25519 completion attestations |
-| `tac-xpress-monitor` | Minimal `zod`-only independent verifier validating Ed25519 signatures, snapshot freshness, and ciphertext inventory without database or decryption keys |
-
-> Repository roles describe software boundaries and credential compartmentalization. Access policies and repository visibility settings are managed and audited separately from code structure.
+| Repository | Visibility | Architectural Responsibility |
+| :--- | :--- | :--- |
+| [`tac-xps/tac-xpress-logistic`](https://github.com/tac-xps/tac-xpress-logistic) | Public | Product showcase, dark-mode screenshots, architectural and API audit docs |
+| [`tac-xps/tac-xpress`](https://github.com/tac-xps/tac-xpress) | Private | Commercial Next.js 16 App Router app (`52` pages, `24` APIs, `22` Server Action modules, `39` tables) |
+| [`tac-xps/tac-xpress-ops`](https://github.com/tac-xps/tac-xpress-ops) | Private | Standalone encrypted Restic backup capture with conditional S3/R2 leases and Ed25519 attestations |
+| [`tac-xps/tac-xpress-monitor`](https://github.com/tac-xps/tac-xpress-monitor) | Private | Minimal `zod`-only independent verifier validating Ed25519 signatures and freshness with zero DB or decryption keys |
 
 ## 2. Layered Application Boundary
 
 | Layer | Responsibility |
 | :--- | :--- |
-| **Presentation** | Server Components for public pages and authenticated layouts; focused client components for interactive tables, scanners, maps, and scroll cinema |
-| **Request Perimeter** | Edge request screening (`proxy.ts`), rate limiting, bot defense, and input validation with Zod |
-| **Application Orchestration** | Next.js Server Actions and Route Handlers enforcing session and active database-role checks before any read or write |
-| **Domain Services** | Pure freight formulas (volumetric/chargeable weight, surcharges, GST treatment), shipment state transitions, custody locks, and document synthesis |
-| **Persistence & Storage** | PostgreSQL via Drizzle ORM with transactional writes, idempotency controls, and private document storage |
-| **Async & Recovery** | Scheduled cron jobs for communication retries, SLA checks, cleanup, and dead-letter queue (DLQ) replay |
+| **Presentation** | Server Components for public and authenticated shells; focused client islands for tables, scanners, straight-line tracker, and scroll cinema |
+| **Request Perimeter** | Edge request screening (`proxy.ts`), Arcjet shield, bot defense, and Zod runtime validation |
+| **Application Orchestration** | `24` API Route Handlers and `22` Server Action modules enforcing live session and database-role checks before any read or write |
+| **Domain Services & STEM** | Pure freight formulas (`lib/stem/`), hub-scoped RBAC, custody locks, direct invoice-to-manifest push, and document synthesis |
+| **Persistence & Storage** | `39` PostgreSQL tables via Drizzle ORM `0.45.2` with transactional locks and private Supabase Storage |
+| **Async & Recovery** | Scheduled cron handlers for communications recovery, SLA checks, cleanup, and admin DLQ replay |
 
 ## 3. Server-First Execution Model
 
-- **Zero proprietary rules in client bundles:** Freight pricing formulas, statutory GST invoice sequencing (`07` Delhi and `14` Manipur issuers), payment `HMAC-SHA256` verification, and database queries execute strictly on the server.
-- **Public data minimization:** Anonymous tracking lookups return a narrowed projection of published route milestones and status, withholding internal warehouse notes, staff names, and sensitive customer details.
-- **Document generation:** Server-side headless Chromium (`puppeteer-core` / `@sparticuz/chromium`) renders vector A4 PDF invoices and thermal labels with embedded fonts and selectable text.
+- **Zero proprietary logic in client bundles:** Freight pricing formulas, statutory GST invoice sequencing (`07` Delhi and `14` Manipur issuers), webhook verification, and database queries execute strictly on the server.
+- **Public data minimization:** Anonymous tracking lookups return a narrowed projection of published route milestones and status, withholding internal warehouse notes, staff names, and commercial totals.
+- **Document generation:** Server-side headless Chromium (`puppeteer-core` / `@sparticuz/chromium`) renders selectable vector A4 PDF invoices and `4x3` thermal shipping labels with embedded fonts.
 
 ## 4. Hosting & Portability
 
-The commercial platform runs on Vercel (`https://tacservice.in`) co-located with hosted Supabase PostgreSQL in `ap-southeast-2` (`syd1`) to minimize database round-trip latency. Core dependencies remain portable across standard PostgreSQL, S3-compatible object storage, HTTPS webhooks, and containerized Chromium, supporting evaluation on dedicated Linux infrastructure when desired.
+Production runs on **Vercel Mumbai (`bom1`)** co-located with **Supabase PostgreSQL Mumbai (`ap-south-1`)** for low round-trip latency across India. A separate Mumbai staging project supports pre-production validation. Core dependencies remain portable across standard PostgreSQL, S3-compatible object storage, HTTPS webhooks, and containerized Chromium.
+
+See [API Routes, Data Model & STEM Engine](api-and-data-model.md) for the complete route and schema audit.
